@@ -1,0 +1,51 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 600;
+  color-scheme: light dark;
+  background-color: #30c552;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* color: #e8e7e9de; */
+  font-synthesis: none; 
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-align: center;
+  /* Removed padding: 250px from :root */
+}
+
+body {
+  margin: 0;              /* reset default margin */
+  padding: 0;             /* reset default padding */
+  min-height: 100vh;      /* full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Now body acts as flex container to center content */
+}
+
+a {
+  font-weight: 500;
+  color: #020202;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #30c552;
+}
+
+button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 1em;
+  font-weight: 500;
+  background-color: #535bf2;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #47ae2d;
+}

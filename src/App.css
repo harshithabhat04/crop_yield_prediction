@@ -1,0 +1,159 @@
+/* Reset margin/padding and make body full height with background image */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  overflow: hidden;
+  font-weight: 2000;
+  font-size: larger;
+
+  /* Background image with overlay gradient */
+  background: 
+    /* linear-gradient(rgba(30, 30, 30, 0.7), rgba(59, 15, 112, 0.7)), */
+    url("C:\Users\Hp\major_pro\crop_yield_pred\src\img.webp") no-repeat center center fixed;
+  background-size: cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Root container fills viewport */
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glassmorphism container with backdrop blur and shadows */
+.main-content {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 50px 70px;
+  /* box-shadow:
+    0 8px 32px 0 rgba(31, 38, 135, 0.5),
+    0 0 20px rgba(59, 15, 112, 0.3); */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+/* Slight scale up on hover */
+.main-content:hover {
+  transform: scale(1.04);
+}
+
+/* Logo with smooth gradient text and shadow */
+.logo {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 900;
+  background: linear-gradient(45deg, #ff4e50, #f9d423);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 1px 1px 8px rgba(255, 78, 80, 0.7);
+  user-select: none;
+}
+
+/* Headings: bigger, bold, white with subtle shadow */
+h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Input and select styling - bigger, cleaner */
+input[type="number"],
+select {
+  font-size: 1.2rem;
+  padding: 12px 20px;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  width: 100%;
+  max-width: 320px;
+  box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.15);
+  color: black;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+input[type="number"]:focus,
+select:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 12px #18ac56;
+}
+
+/* Button styling with gradient, bigger size and unique effects */
+button {
+  background: linear-gradient(135deg, #2f1192, #18ac56);
+  color: #fff;
+  padding: 16px 40px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  margin-top: 2rem;
+  box-shadow: 0 8px 25px rgba(24, 172, 86, 0.6);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: background 0.4s ease, box-shadow 0.4s ease, transform 0.2s ease;
+  user-select: none;
+  display: inline-block;
+  min-width: 200px;
+}
+
+/* Button hover with stronger gradient and glow */
+button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #18ac56, #2f1192);
+  box-shadow: 0 12px 30px rgba(24, 172, 86, 0.9);
+  transform: translateY(-4px);
+}
+
+/* Disabled button style */
+button:disabled {
+  background: #555555;
+  cursor: not-allowed;
+  box-shadow: none;
+  color: #aaa;
+  transform: none;
+}
+
+/* Button active press effect */
+button:active:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(24, 172, 86, 0.7);
+}
+
+/* Smooth fade-in animation for main container */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-content {
+  animation: fadeInUp 0.7s ease forwards;
+}
